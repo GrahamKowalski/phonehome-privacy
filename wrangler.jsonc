@@ -1,0 +1,9 @@
+{
+  // Privacy policy for the Phone Home Android app, served at phonehome.fenetregroup.us.
+  // Only public/ is served. Deploy: npx wrangler deploy
+  "name": "phonehome-privacy",
+  "compatibility_date": "2026-10-01",
+  "assets": { "directory": "./public" },
+  "routes": [{ "pattern": "phonehome.fenetregroup.us", "custom_domain": true }],
+  "workers_dev": false
+}
