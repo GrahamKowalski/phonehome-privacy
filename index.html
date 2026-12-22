@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phone Home privacy policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0 auto; padding: 2rem 1.25rem 4rem; max-width: 40rem; line-height: 1.6;
+         font-family: -apple-system, "Segoe UI", Roboto, system-ui, sans-serif; }
+  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.05rem; margin-top: 2rem; }
+  .date { opacity: .7; font-size: .9rem; }
+  footer { margin-top: 3rem; font-size: .85rem; opacity: .7; }
+</style>
+</head>
+<body>
+
+<h1>Phone Home privacy policy</h1>
+<p class="date">Effective December 22, 2026</p>
+
+<p>Phone Home (&ldquo;the app&rdquo;) is developed by Fenetre Group LLC. This policy explains what the app
+does with your data. The short version: your readings and recordings stay on your phone, and we never
+receive any of them. The one way data leaves the phone through the app is Publish, which is off until you
+turn it on and sends only to a server you choose.</p>
+
+<h2>What the app reads</h2>
+<p>The app shows readings from your phone's own hardware: its motion, magnetic, pressure, light and
+proximity sensors, the step counter, the microphone, the satellite receiver (GPS), Wi-Fi, Bluetooth, NFC,
+the battery and the system. Each instrument opens its hardware only while it is on screen, or while a
+recording you chose to keep going in the background is running, which always shows a notification. Each
+instrument asks for its permission the first time you open it.</p>
+<ul>
+  <li><strong>Microphone.</strong> Sound level, spectrum and tuner turn what the microphone hears into
+  numbers. The sound itself is not kept, unless you turn on &ldquo;Keep the sound&rdquo; in Settings; then
+  a sound recording also saves a WAV file in the app's private storage on your phone.</li>
+  <li><strong>Location.</strong> The GPS instrument shows your position, and Android requires the location
+  permission before an app may list nearby Wi-Fi networks. Your position is shown, and saved only in a
+  recording you start. The app has no background location permission.</li>
+  <li><strong>Bluetooth and Wi-Fi.</strong> The app lists nearby devices and networks and their signal
+  strength while those instruments are on screen. It declares to Android that it never uses Bluetooth
+  scans to work out your location.</li>
+  <li><strong>NFC.</strong> The app reads a tag you hold to the phone and shows what is on it. It never
+  writes to tags.</li>
+</ul>
+
+<h2>Where your data is kept</h2>
+<p>Recordings and settings are stored only in the app's private storage on your device, and the app is
+left out of Android's cloud backups. The app has no account system and no server of its own. It does not
+collect analytics, crash reports or advertising identifiers, and it contains no advertising or
+third-party analytics software.</p>
+
+<h2>Publish (off unless you turn it on)</h2>
+<p>Publish sends the dashboard's pinned readings to an MQTT server whose address you type in, typically
+your own Home Assistant. It runs only while the dashboard is on screen, and the dashboard says so. What is
+sent: the numbers you pinned (which can include your GPS position or step count, if you pin those), your
+phone's make and model, and the app's version, so Home Assistant can name the sensors. It goes only to
+the server you entered, never to us. Whether the connection is encrypted depends on your server and the
+TLS setting you choose. What happens to the data on that server is up to you.</p>
+
+<h2>Exports</h2>
+<p>When you share or save a recording (CSV, JSON, GPX or WAV), the file goes to the app or folder you
+choose. From that point it is governed by that app's or service's policy, not this one.</p>
+
+<h2>Purchases</h2>
+<p>The Pro unlock is a one-time purchase sold through Google Play. Google processes the payment and tells
+the app whether the purchase is active; the app never receives your payment details. The Google Play
+Billing software inside the app talks to the Google Play Store app on your phone to check and complete
+purchases, and Google may collect its own service diagnostics. Google's privacy policy governs the
+transaction.</p>
+
+<h2>Deleting your data</h2>
+<p>Delete individual recordings inside the app, or uninstall the app to remove everything it stored.
+Nothing is left on a server of ours, because there is none. Readings you published live on your own
+server; delete them there.</p>
+
+<h2>Children</h2>
+<p>The app is not directed at children under 13 and is not designed for them.</p>
+
+<h2>Changes</h2>
+<p>Any change to this policy will be posted at this address with a new effective date.</p>
+
+<h2>Contact</h2>
+<p>Fenetre Group LLC, <a href="mailto:contact@fenetregroup.us">contact@fenetregroup.us</a></p>
+
+<footer>Phone Home is an independent app. Home Assistant is a trademark of its owners and is not affiliated with this app.</footer>
+</body>
+</html>
